@@ -1,1 +1,1 @@
-Welcome to the 2020OSS_miniproject wiki!
+2020-1 OSS mini project 19팀 입니다
