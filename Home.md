@@ -37,10 +37,10 @@
 * 주어진 데이터 내에서 검색기능
     * `int loadData(MENU t[])`  저장된 파일을 불러오는 함수
     * `void saveData(MENU t[],int count)`  파일을 저장하는 함수
-    * `void searchMenu(MENU *t,int count)`  원하는 메뉴검색(이름)
-    * `void searchPrice(MENU *t,int count)` 원하는 메뉴검색(가격)
-    * `void searchSize(MENU *t,int count)` 원하는 메뉴검색(크기)
-    * `void searchType(MENU *t,int count)` 원하는 메뉴검색(타입)
+    * `void searchMenu(MENU *t[],int count)`  원하는 메뉴검색(이름)
+    * `void searchPrice(MENU *t[],int count)` 원하는 메뉴검색(가격)
+    * `void searchSize(MENU *t[],int count)` 원하는 메뉴검색(크기)
+    * `void searchType(MENU *t[],int count)` 원하는 메뉴검색(타입)
 
 
 ***
